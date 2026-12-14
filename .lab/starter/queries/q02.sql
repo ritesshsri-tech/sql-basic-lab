@@ -1,0 +1,3 @@
+-- Q02 (B2). Write ONE query below this comment, ending with a semicolon.
+-- Task: the titles of books whose title starts with the letter S, or that were published in 1961 or 1965
+-- (use LIKE and IN). Sort by title, A to Z. One column: title.

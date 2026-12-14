@@ -1,0 +1,3 @@
+-- Q04 (B2, B3). Write ONE query below this comment, ending with a semicolon.
+-- Task: each different city of the members once, and the text unknown in place of a missing city
+-- (use DISTINCT and COALESCE). One column: city.

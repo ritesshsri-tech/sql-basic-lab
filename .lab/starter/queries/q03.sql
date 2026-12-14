@@ -1,0 +1,3 @@
+-- Q03 (B3). Write ONE query below this comment, ending with a semicolon.
+-- Task: the names of members who do NOT live in Berlin, including the member whose city is unknown.
+-- Beware: NULL is not equal and not unequal to anything. One column: name.

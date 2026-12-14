@@ -1,0 +1,3 @@
+-- Q05 (B4). Write ONE query below this comment, ending with a semicolon.
+-- Task: for every loan that has not been returned yet, the member's name and the book's title (INNER JOIN).
+-- Columns, in this order: member, title (so you must rename the name column with AS).

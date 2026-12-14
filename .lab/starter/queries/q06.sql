@@ -1,0 +1,3 @@
+-- Q06 (B4). Write ONE query below this comment, ending with a semicolon.
+-- Task: the names of members who have never borrowed a book (LEFT JOIN, then keep the rows with no match).
+-- One column: name.

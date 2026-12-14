@@ -1,0 +1,3 @@
+-- Q08 (B5). Write ONE query below this comment, ending with a semicolon.
+-- Task: the titles of books that were loaned more than once, with the number of loans (GROUP BY and HAVING).
+-- Columns, in this order: title, loans.

@@ -1,0 +1,3 @@
+-- Q07 (B5). Write ONE query below this comment, ending with a semicolon.
+-- Task: for every member, the name and the number of loans, including members with 0 loans.
+-- Columns, in this order: name, loans.

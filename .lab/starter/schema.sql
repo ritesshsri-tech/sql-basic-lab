@@ -1,0 +1,10 @@
+-- schema.sql (B6). The check loads the library dataset first (member, book, loan), then runs this file once.
+-- Task: create the table review (a member's rating of a book) with exactly these columns, in this order:
+--   id          whole number, primary key, filled in automatically (GENERATED ALWAYS AS IDENTITY)
+--   book_id     whole number, required, must point to an existing book
+--   member_id   whole number, required, must point to an existing member
+--   rating      whole number, required, only 1 to 5 allowed
+--   comment     text, may be empty
+--   reviewed_on date, required, today's date when you do not give one
+-- Also: the same member may review the same book only once.
+-- Write only CREATE TABLE here: do not change member, book or loan.

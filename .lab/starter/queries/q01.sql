@@ -1,0 +1,3 @@
+-- Q01 (B2). Write ONE query below this comment, ending with a semicolon.
+-- Task: the title and year of books with at least 250 pages that were published from 1980 to 1995 (both included).
+-- Show the two newest of them, newest first. Columns, in this order: title, year.
